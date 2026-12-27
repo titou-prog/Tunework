@@ -35,5 +35,6 @@ Mini-jeux pour apprendre à **chanter juste** : c'est la justesse de la voix (mi
 Tessiture (préréglages ou mesure au micro), octave libre (voix qui muent), note guide, notation Do Ré Mi (La3 = 440 Hz) ou C D E, sensibilité du micro, volume, diagnostic du son.
 
 ## Remarques
+- Un problème ? Dans l'appli, « Signaler un bug » (en bas de l'accueil, en pause ou en fin de partie).
 - Le micro ne fonctionne que sur une adresse **https** (GitHub Pages convient).
 - Fichier unique `index.html` (HTML, Tailwind CSS, JavaScript). Une connexion internet est nécessaire pour le style et les polices.
